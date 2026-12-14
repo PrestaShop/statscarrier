@@ -13,6 +13,7 @@
     "php": ">=5.4"
   },
   "require-dev": {
+    "friendsofphp/php-cs-fixer": "^3.2",
     "prestashop/php-dev-tools": "^5"
   },
   "config": {
