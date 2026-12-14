@@ -1,6 +1,16 @@
 name: PHP tests
 on: [push, pull_request]
 jobs:
+  # Check the PHP code follow the coding standards
+  php-cs-fixer:
+    name: PHP-CS-Fixer
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run PHP-CS-Fixer
+        uses: PrestaShop/.github/.github/actions/php-ci/php-cs@master
+        with:
+          php-version: '7.4'
+
   # Run PHPStan against the module (PHP 7.4 – PS 8.2)
   phpstan-74-81:
     name: PHPStan (PHP 7.4 - 8.1)
